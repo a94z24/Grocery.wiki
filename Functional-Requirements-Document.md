@@ -16,4 +16,5 @@
 | 13 | Customer should be able to indicate a pickup location and time on the app | High | None | 
 | 14 | Customer should be able to mark items for later purchase on the app | Low | Convenience, not critical for function of the app |
 | 15 | Customer should be able to log in to some account on the app| High | Could just be app account, could be rewards account|
-| 16 | Minor customers should be able to verify age (with cashier or with app) before they are able to purchase alcohol | High | Minors will be disallowed to purchase alcohol as well as anyone without proof of age |
+| 16 | Customer should be able to log out to some account on the app| High | None |
+| 17 | Minor customers should be able to verify age (with cashier or with app) before they are able to purchase alcohol | High | Minors will be disallowed to purchase alcohol as well as anyone without proof of age |
